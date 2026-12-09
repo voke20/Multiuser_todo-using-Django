@@ -155,7 +155,7 @@ CORS_ALLOWED_ORIGINS = [
     "https://multiuser-notetaking-frontend.vercel.app",
 ]
 
-CORS_TRUSTED_ORIGINS = [
+CSRF_TRUSTED_ORIGINS = [
     "http://localhost:5173",
     "http://127.0.0.1:5173",
     "https://multiuser-notetaking-frontend.vercel.app",
