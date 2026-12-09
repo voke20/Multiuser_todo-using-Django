@@ -34,7 +34,7 @@ environ.Env.read_env(BASE_DIR / ".env")
 SECRET_KEY = env("SECRET_KEY")
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = env.bool("DEBUG", default=FALSE)
+DEBUG = env.bool("DEBUG", default=False)
 
 ALLOWED_HOSTS = [
     "localhost",
