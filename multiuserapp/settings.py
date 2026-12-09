@@ -36,7 +36,12 @@ SECRET_KEY = env("SECRET_KEY")
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = env.bool("DEBUG", default=FALSE)
 
-ALLOWED_HOSTS = ["localhost", "127.0.0.1", "amino-reverend-subsoil.ngrok-free.dev"]
+ALLOWED_HOSTS = [
+    "localhost",
+    "127.0.0.1",
+    "amino-reverend-subsoil.ngrok-free.dev",
+    ".vercel.app",
+]
 
 
 # Application definition
