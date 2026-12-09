@@ -216,7 +216,7 @@ DEFAULT_FROM_EMAIL = env("EMAIL_HOST_USER")
 EMAIL_HOST_PASSWORD = env("EMAIL_HOST_PASSWORD")
 EMAIL_HOST_USER = env('EMAIL_HOST_USER')
 
-LOG_DIR = BASE_DIR / "logs"
+LOG_DIR = Path("/tmp/logs")
 LOG_DIR.mkdir(parents=True, exist_ok=True)
 
 LOGGING = {
