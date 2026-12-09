@@ -239,7 +239,7 @@ LOGGING = {
         },
         "file": {
             "class": "logging.FileHandler",
-            "filename": BASE_DIR / "logs/django.log",
+            "filename": LOG_DIR / "django.log",
             "formatter": "verbose",
         },
     },
